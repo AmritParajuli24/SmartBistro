@@ -1,0 +1,110 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Scenario 2 - Table Reservation" id="pMQ2Noo0MXpVCMFbT2HN">
+    <mxGraphModel dx="653" dy="470" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=20;fontStyle=1;" value="SmartBistro Sequence Diagram - Scenario 2: Table Reservation" vertex="1">
+          <mxGeometry height="40" width="720" x="230" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;fontSize=14;fontStyle=1;" value="Customer" vertex="1">
+          <mxGeometry height="40" width="120" x="90" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;fontSize=14;fontStyle=1;" value="Reservation Page" vertex="1">
+          <mxGeometry height="40" width="150" x="300" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ecfdf5;strokeColor=#16a34a;fontSize=14;fontStyle=1;" value="Backend Server" vertex="1">
+          <mxGeometry height="40" width="140" x="540" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;fontSize=14;fontStyle=1;" value="Database" vertex="1">
+          <mxGeometry height="40" width="120" x="770" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fdf4;strokeColor=#15803d;fontSize=14;fontStyle=1;" value="Restaurant Staff" vertex="1">
+          <mxGeometry height="40" width="140" x="970" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-7" edge="1" parent="1" source="t5Rzx7HEmQXDwD5YnrHj-2" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="150" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-8" edge="1" parent="1" source="t5Rzx7HEmQXDwD5YnrHj-3" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="375" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-9" edge="1" parent="1" source="t5Rzx7HEmQXDwD5YnrHj-4" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-10" edge="1" parent="1" source="t5Rzx7HEmQXDwD5YnrHj-5" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="830" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-11" edge="1" parent="1" source="t5Rzx7HEmQXDwD5YnrHj-6" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1040" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fed7aa;strokeColor=#ea580c;" value="" vertex="1">
+          <mxGeometry height="450" width="14" x="368" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#bbf7d0;strokeColor=#16a34a;" value="" vertex="1">
+          <mxGeometry height="340" width="14" x="603" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#bfdbfe;strokeColor=#2563eb;" value="" vertex="1">
+          <mxGeometry height="170" width="14" x="823" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-15" edge="1" parent="1" style="endArrow=block;html=1;fontSize=12;" value="1. Open reservation page">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="150" y="170" as="sourcePoint" />
+            <mxPoint x="368" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-16" edge="1" parent="1" style="endArrow=block;html=1;fontSize=12;" value="2. Enter date, time and number of guests">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="150" y="220" as="sourcePoint" />
+            <mxPoint x="368" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-17" edge="1" parent="1" style="endArrow=block;html=1;fontSize=12;" value="3. Submit reservation request">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="375" y="270" as="sourcePoint" />
+            <mxPoint x="603" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-18" edge="1" parent="1" style="endArrow=block;html=1;fontSize=12;" value="4. Check table availability">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="320" as="sourcePoint" />
+            <mxPoint x="823" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-19" edge="1" parent="1" style="endArrow=block;html=1;dashed=1;fontSize=12;" value="5. Return available table details">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="823" y="380" as="sourcePoint" />
+            <mxPoint x="610" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-20" edge="1" parent="1" style="endArrow=block;html=1;fontSize=12;" value="6. Save reservation">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="440" as="sourcePoint" />
+            <mxPoint x="823" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-21" edge="1" parent="1" style="endArrow=block;html=1;fontSize=12;" value="7. Notify staff dashboard">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="510" as="sourcePoint" />
+            <mxPoint x="1040" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t5Rzx7HEmQXDwD5YnrHj-22" edge="1" parent="1" style="endArrow=block;html=1;dashed=1;fontSize=12;" value="8. Show booking confirmation">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="603" y="580" as="sourcePoint" />
+            <mxPoint x="150" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
